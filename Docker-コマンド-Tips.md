@@ -2,7 +2,7 @@
 Docker Documentation
 https://docs.docker.com/engine/reference/commandline/docker/
 
-# 基本一連のコマンド
+# 一連の基本操作
 ### services の build を開始する  
 サービスが一度構築されたあとで、デフォルトで project_service としてタグ付けされる。  
  `--no-cache` optionを使えばキャッシュを使わずにimageをbuildできる。
